@@ -1,0 +1,25 @@
+{
+  "place": "bottom",
+  "size": 26,
+  "title": "Voice",
+  "palette": [
+    {
+      "title": "Voice: talk to the focused agent",
+      "group": "Voice",
+      "words": "voice talk dictate whisper speak mic microphone superwhisper",
+      "command": "voice.talk"
+    },
+    {
+      "title": "Voice: say a new task (Dispatch)",
+      "group": "Voice",
+      "words": "voice dispatch task spawn agent",
+      "command": "voice.task"
+    },
+    {
+      "title": "Voice: turn on or off",
+      "group": "Voice",
+      "words": "voice mic off on toggle disable enable whisper",
+      "command": "voice.toggle"
+    }
+  ]
+}

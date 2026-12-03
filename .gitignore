@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+# written by Herdr for editors
+gpui-kit.d.ts
+jsconfig.json
