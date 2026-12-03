@@ -108,7 +108,7 @@ Moves the mod to `~/.config/herdr-app/backup-mods/` (nothing is deleted) and unb
 
 ## 🧩 The family
 
-Small mods that work alone and better together. They come from the Pixel HQ Plus layout for Herdr.
+Small mods that work alone and better together. They come from [Pixel HQ Plus](https://github.com/NebulaTris/herdr-pixel-hq-plus), a pixel-art office layout for Herdr with all of them (27 mods).
 
 | | Mod | What it does |
 |---|---|---|
