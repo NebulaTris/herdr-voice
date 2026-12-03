@@ -8,7 +8,7 @@
 
 <img src="preview.png" alt="Voice" width="820">
 
-<sub>Shown with its companion Dispatch, which holds its switches and the stuck-agent cards. On its own, Voice is a bar along the bottom.</sub>
+<sub>You press ⌘⇧J and say "yes": the stuck agent's 1 Yes is pressed. The stuck-agent cards and voice switches live in Dispatch; on its own, Voice is a bar along the bottom.</sub>
 
 </div>
 
