@@ -4,6 +4,8 @@ A bar that lets you talk to any CLI agent in Herdr: ⌘⇧J, speak, and the word
 
 ![Voice](preview.png)
 
+This is the brief for building Voice from an empty folder. The files in this repo are one build of it.
+
 ## What you see
 
 - A 26 px bar docked at the bottom (or a 150 px pill in a status row), `#181825` with a 1 px `#313244` left border, JetBrains Mono.
